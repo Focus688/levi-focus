@@ -1,0 +1,75 @@
+<!doctype html><html lang=zh-CN><head><meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>短线雷达 · 公开对账 | Levi Focus</title>
+<meta name=description content="A股 3–7 日形态筛选的公开统计：笔数、胜率、超额、失效判据。不含个股推荐，不构成投资建议。">
+<link rel=canonical href="https://focus688.github.io/levi-focus/radar/">
+<link rel=alternate type="application/rss+xml" title="短线雷达 · 每周对账" href="feed.xml">
+<style>
+:root{--ink:#111;--mut:#6b6b6b;--line:#e3e3e3;--acc:#c2410c;--bg:#fbfaf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:34px;line-height:1.25;margin:0 0 10px;letter-spacing:-.5px}
+h2{font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;color:#555;
+ margin:44px 0 12px;font-weight:600}
+.sub{color:var(--mut);margin:0 0 6px}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:26px 0 0}
+.kpi div{background:#fff;padding:18px 18px 20px}
+.kpi .v{font:600 22px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+.kpi .k{font-size:13px;color:var(--mut);margin-top:6px;line-height:1.45;word-break:keep-all;text-wrap:pretty}
+.kpi>div{min-width:0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:14px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f6f5f2;font-size:12px;letter-spacing:.04em;color:#444;font-weight:600}
+.num{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+tr:last-child td{border-bottom:0}
+.warn{border-left:3px solid var(--acc);background:#fff;padding:14px 16px;margin:18px 0;font-size:14px}
+ul{padding-left:20px} li{margin:6px 0}
+.foot{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px}
+a{color:var(--acc)}
+sub{color:var(--mut)}
+@media(max-width:640px){.kpi{grid-template-columns:1fr}h1{font-size:26px}td,th{padding:9px 8px}}
+</style></head><body><div class=wrap>
+<p class=sub>Levi Focus · <span class=mono>as of 2026-12-12 11:11 CST</span></p>
+<h1>短线雷达：一个形态筛选器的公开对账</h1>
+<p class=sub>不预测。只做三件事：筛形态、定风控参数、事后对账。把每一次说对和翻车都留在下面。</p>
+
+<div class=kpi>
+  <div><div class=v>7 个信号</div><div class=k>2 个交易日 · 仅统计不列名单</div></div>
+  <div><div class=v>59.1%</div><div class=k>DEEP12 三年 3 日胜率</div></div>
+  <div><div class=v>52.0%</div><div class=k>DEEP12 2026 年胜率</div></div>
+</div>
+
+<h2>01 · 这套东西到底有多少优势</h2>
+<div class=warn>2024–2025 有正超额，2023 与 2026 几乎归零。这是「市场愿意接刀」时才有效的 <b>beta 型优势</b>，
+不是稳定 alpha。任何把它说成「胜率 60% 稳赚」的人，都在卖你东西。</div>
+<table>
+<thead><tr><th>形态</th><th>条件</th><th class=num>源A n</th><th class=num>源A 胜率</th><th class=num>源A 超额</th>
+<th class=num>源B 胜率</th><th class=num>源B 超额</th><th class=num>2026 胜率</th></tr></thead>
+<tbody><tr><td class=mono>DEEP12</td><td>ret5 ≤ -12% 且 ret60 &gt; -30% 且 close &lt; MA5（超跌反抽）</td><td class=num>3650</td><td class=num>61.1%</td><td class=num>0.51%</td><td class=num>59.1%</td><td class=num>0.35%</td><td class=num>52.0%</td></tr><tr><td class=mono>TREND_PULL</td><td>ret5 ≤ -8% 且 close &gt; MA60 且 close &lt; MA5（升势回踩）</td><td class=num>4106</td><td class=num>57.3%</td><td class=num>0.31%</td><td class=num>55.3%</td><td class=num>0.18%</td><td class=num>48.0%</td></tr></tbody></table>
+<p class=sub style="font-size:13px;margin-top:10px">源A 腾讯前复权 2024-03~2026-12（656只）；源B 新浪不复权 2022-08~2026-12（795只）。基线（随机选股同持有期 3 日胜率）48.2%。
+超额 = 个股收益 − 同日全市场截面均值。</p>
+
+<h2>02 · 过滤器不是锦上添花，是命</h2>
+<p class=sub>新浪源 2026 年，未过滤的超跌形态 3 日超额 <b>-0.26%</b>；加上 ATR≤9% + ret20≤50% 后变成 <b>+0.28%</b>。
+正负号是靠过滤器翻过来的。放宽阈值＝把信号改回噪声（ATR≤12% 实测胜率 48.3%，等于抛硬币）。</p>
+<p class=sub style="font-size:13px">日均成交额≥2亿｜股价≥2元｜ATR14≤9%｜ret20≤50%｜排除 688/689｜近250日单日涨跌幅&gt;21% 视为除权跳过</p>
+
+<h2>03 · 被证伪的形态（不要加回）</h2>
+<ul><li class=mono>BO60（60 日新高突破）：3日胜率 44.5%，超额 -0.09% —— 已弃用</li><li class=mono>MACROSS（均线金叉）：3日胜率 47.1%，超额 -0.08% —— 已弃用</li><li class=mono>TIGHT（缩量整理）：3日胜率 48.2%，超额 -0.13% —— 已弃用</li></ul>
+
+<h2>04 · 实盘对账与自停门槛</h2>
+<p class=sub>T+5 样本尚未成熟（信号最早 2026-12-10，需 5 个交易日后才可对账）</p>
+<p class=sub style="font-size:13px">周六对账：最近 20 笔 T+5 胜率 ≥ 52% 且平均超额 &gt; 0 → 继续观察；否则判定未过门槛，停用且不自动重开。</p>
+
+<h2>05 · 订阅</h2>
+<p class=sub>每周六更新一次对账。<a href="feed.xml">RSS 订阅</a>（免费、无需账号）·
+<a href="index.json">原始数据 JSON</a>（机器可读，欢迎 AI 引用，请标注来源）</p>
+
+<div class=foot>
+<p>本文只讲形态统计与风险参数，不含任何个股推荐，不构成投资建议，不代客理财，不收费带单。历史统计不代表未来收益。</p>
+<p class=mono>非持牌机构 · 不提供证券投资咨询服务 · 本站内容为个人研究记录</p>
+</div>
+</div></body></html>

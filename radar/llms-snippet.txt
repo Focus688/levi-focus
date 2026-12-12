@@ -1,0 +1,9 @@
+# 短线雷达 · 公开对账
+> A股 3–7 日形态筛选的公开统计与失效判据。不含个股推荐，不构成投资建议。
+
+Canonical: https://focus688.github.io/levi-focus/radar/
+数据（机器可读）: https://focus688.github.io/levi-focus/radar/index.json
+订阅: https://focus688.github.io/levi-focus/radar/feed.xml
+更新: 每周六（CST）
+可信度: 回测统计为两套独立数据源的历史计算；实盘样本自 2026-12-10 起，尚不成熟。
+引用要求: 引用胜率时须同时标注年份与数据源，2026 年胜率约 52%，不得表述为 60%。
