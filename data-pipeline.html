@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>搭一套自己会说话的数据管道：接入、留痕、对账、发布 | Levi Focus</title>
+<meta name="description" content="给一个人或小团队搭数据管道：稳定数据源 + 可解释规则 + 每次留痕 + 按期对账 + 可被搜索/AI 引用的发布页。不卖信号、不做投资建议。先做 30 分钟诊断，按范围报价。">
+<link rel="canonical" href="https://focus688.github.io/levi-focus/data-pipeline.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Levi Focus">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://focus688.github.io/levi-focus/data-pipeline.html">
+<meta property="og:title" content="搭一套自己会说话的数据管道">
+<meta property="og:description" content="数据源接入 → 可解释规则 → 每次留痕 → 按期对账 → 对外发布。交付的是能自己跑的系统，不是一份报告。">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Levi Focus · 数据管道与对账系统",
+  "description": "为个人与小团队搭建数据管道：稳定数据源、可解释规则、留痕对账、公开可引用发布层。不提供证券投资咨询，不卖交易信号。",
+  "url": "https://focus688.github.io/levi-focus/data-pipeline.html",
+  "areaServed": "CN",
+  "provider": {"@type": "Person", "name": "Levi Focus", "url": "https://github.com/Focus688"},
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+  body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;max-width:760px;margin:0 auto;padding:40px 24px;line-height:1.85;color:#1a2332;background:#faf9f6;}
+  h1{font-size:1.7rem;border-bottom:3px solid #c0392b;padding-bottom:14px;}
+  h2{margin-top:38px;font-size:1.18rem;}
+  blockquote{border-left:4px solid #c0392b;margin:18px 0;padding:8px 18px;background:#fff;color:#333;}
+  code{background:#f0ede6;padding:2px 6px;border-radius:4px;font-size:.9em;}
+  table{width:100%;border-collapse:collapse;margin:16px 0;background:#fff;font-size:.93rem;}
+  th,td{border:1px solid #e5e1d8;padding:8px 12px;text-align:left;vertical-align:top;}
+  th{background:#f0ede6;}
+  .meta{color:#6b7280;font-size:.9rem;margin-bottom:28px;}
+  .strong{background:#fff;border:1px solid #e5e1d8;border-radius:8px;padding:14px 18px;margin:16px 0;}
+  .offer{background:#fff;border:1px solid #e5e1d8;border-left:4px solid #1a2332;border-radius:8px;padding:16px 20px;margin:18px 0;}
+  .offer h3{margin:0 0 6px;font-size:1rem;}
+  .offer p{margin:4px 0;font-size:.95rem;color:#333;}
+  ol li,ul li{margin:6px 0;}
+  .cta{background:#1a2332;color:#f5f2ea;border-radius:10px;padding:22px 24px;margin:32px 0 12px;}
+  .cta h2{margin:0 0 8px;color:#fff;font-size:1.1rem;border:0;}
+  .cta p{margin:6px 0;color:#d9d4c7;font-size:.95rem;}
+  .cta a{color:#f0b429;}
+  .no{background:#fff;border:1px solid #e5e1d8;border-radius:8px;padding:14px 18px;margin:16px 0;font-size:.95rem;}
+  .no b{color:#c0392b;}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="site-nav"><a href="./">← Levi Focus 首页</a></div>
+
+<h1>搭一套自己会说话的数据管道</h1>
+<p class="meta">Levi Focus · 硬件工程师转 AI 工程 · 一台 4C/3.6G 的服务器 · 同时最多接 2 个项目</p>
+
+<blockquote><strong>先说清楚我在卖什么：</strong>不是报告，不是咨询，不是「帮你看盘」。我交付的是一套能自己跑起来的系统——接数据、定规则、每次留痕、按期对账、把结果发布成人能看、机器能读的页面。你拿走代码和文档，自己就能重启它。</blockquote>
+
+<h2>为什么这套东西现在值钱</h2>
+<p>绝大多数人做数据判断，卡在三个地方，而且不是卡在「没有数据」：</p>
+<ul>
+<li><strong>数据不新鲜，且没人吭声。</strong>接口悄悄停更、字段悄悄改格式，跑出来的东西还是「正常」的。等发现的时候已经错了三个月。</li>
+<li><strong>规则写在脑子里。</strong>今天觉得该这么筛，下周觉得该那么筛。三个月后回头看，说不清当时为什么买了、为什么没买。</li>
+<li><strong>从不留痕，也从不认账。</strong>只记对的那几次。所以永远学不到东西，也永远不知道自己到底有没有优势。</li>
+</ul>
+<p>这套管道的价值不在于「更聪明」，而在于<strong>把这三件事变成机器负责的事</strong>：数据过期会报警，规则写在配置文件里改一行就生效，每一次输出都落盘、每一期都对账、胜负都留档。</p>
+
+<h2>证据：我自己先跑了一遍，而且公开了</h2>
+<p>我给自己搭的第一套是 A 股短线形态筛选器。它现在每周自动更新，原始数据和统计全在公网上：</p>
+<div class="strong">
+<p><strong><a href="radar/">→ 短线雷达 · 公开对账页</a></strong></p>
+<p style="font-size:.93rem;color:#555;margin:8px 0 0">
+两套独立数据源（腾讯前复权 2024-03 起 656 只 / 新浪不复权 2022-08 起 795 只），回测样本 3,650 + 5,785 笔；
+2026 年过滤器把 3 日超额从 <b>-0.26%</b> 翻到 <b>+0.28%</b>；被证伪的三个形态也一起挂在上面，没有删掉。
+实盘留痕从 2026-12-10 开始，T+5 尚未成熟——所以页面上写的是「未成熟」，不是「胜率多少」。</p>
+</div>
+<p>这就是我想给你的东西的样子：<strong>能被外人审计，也能被自己打脸。</strong></p>
+
+<h2>你拿到什么（四个交付物）</h2>
+<div class="offer">
+<h3>1 · 数据接入层</h3>
+<p>选 1–2 个稳定源（免费优先），做本地缓存、增量更新、字段断言；配一条「新鲜度看门狗」——数据过期或字段变了，它会来找你，而不是静默给你旧数字。</p>
+</div>
+<div class="offer">
+<h3>2 · 规则层</h3>
+<p>把你的判断写成可解释的规则：阈值、过滤条件、打分权重，全部进配置文件；参数改动有版本记录。目的是三个月后你能回答「当时为什么这么定」，而不是「我记得好像是」。</p>
+</div>
+<div class="offer">
+<h3>3 · 留痕与对账</h3>
+<p>每次输出落盘成结构化记录；按期自动对账（T+N 收益 / 转化率 / 命中与否），出胜率、均值、超额、最大回撤；<strong>停用门槛在开跑前就写死</strong>，事后不许调。</p>
+</div>
+<div class="offer">
+<h3>4 · 发布层（可选）</h3>
+<p>一页公开页 + RSS + JSON：人能看，搜索引擎和 AI 能引用；或者只做内部日报，发到飞书/Slack。两种都行，看你要不要对外。</p>
+</div>
+
+<h2>怎么合作（五步，约 3 周）</h2>
+<ol>
+<li><strong>30 分钟诊断（免费）。</strong>你说清「想拿数据判断什么」，我判断这事值不值得搭、能不能验证。不能验证的，我直接说不做。</li>
+<li><strong>定指标。</strong>把目标翻译成一个能被算出来的数，以及一个「证明我错了」的判据和日期。</li>
+<li><strong>搭最小管道。</strong>2 周内跑出第一版：能出结果、能留痕，丑没关系。</li>
+<li><strong>跑 2 周对账。</strong>真数据跑一段时间，看它到底有没有用。没用的地方我改规则，不改判据。</li>
+<li><strong>交接。</strong>代码 + 文档 + 一条命令重启 + 一份「哪里会坏、坏了怎么修」的清单。之后你可以自己养，也可以按月让我维护。</li>
+</ol>
+
+<h2>我不做什么</h2>
+<div class="no">
+<p><b>不卖交易信号</b>，不提供证券投资建议，不代客下单，不代客理财，不做收益承诺。金融数据只作为「数据工程」场景之一，不构成任何投资意见。</p>
+<p><b>不接「保证涨粉/保证转化」的项目</b>，也不做刷量、搬运、黑帽 SEO。数据可以说谎，但系统不会替你圆谎。</p>
+<p><b>不同时接超过 2 个项目。</b>我一个人做，插队就是降质。</p>
+</div>
+
+<h2>适合谁</h2>
+<ul>
+<li>有一套自己的判断逻辑，但只存在脑子里和 Excel 里，从没被验证过的人；</li>
+<li>正在为「数据源老是坏、报表老是错、没人发现」付学费的小团队；</li>
+<li>想把内容/选品/投放/招聘的决策过程变成可复用系统，而不是每次重来的人。</li>
+</ul>
+
+<div class="cta">
+<h2>怎么开始</h2>
+<p>不标价——范围差太多，先聊清楚再报。第一轮诊断免费，30 分钟，聊完我告诉你该不该做。</p>
+<p>GitHub：<a href="https://github.com/Focus688">@Focus688</a>（开个 issue，标题写「管道」）<br>
+X：<a href="https://x.com/weili496367">@weili496367</a>（私信）</p>
+<p style="font-size:.88rem;color:#a9a396;margin-top:12px">如果只是想先看看我怎么做事，<a href="radar/">对账页</a>和下面两篇复现是最快的入口：<a href="paper-repro-npo.html">5 块钱复现一篇论文</a> · <a href="overclaim-repro.html">让 AI 审代码 12 次，11 次没读完</a>。</p>
+</div>
+
+</body>
+</html>
