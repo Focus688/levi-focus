@@ -30,9 +30,13 @@ ul{padding-left:20px} li{margin:6px 0}
 .foot{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px}
 a{color:var(--acc)}
 sub{color:var(--mut)}
+.svc{background:#fff;border:1px solid var(--line);border-left:3px solid var(--acc);padding:18px 20px;margin:22px 0 6px}
+.svc-k{margin:0;font-size:12.5px;color:var(--mut);letter-spacing:.06em}
+.svc-t{margin:6px 0 10px;font-size:14.5px;line-height:1.65;color:#2b2b2b}
+.svc-a{margin:0;font-size:15px;font-weight:600}
 @media(max-width:640px){.kpi{grid-template-columns:1fr}h1{font-size:26px}td,th{padding:9px 8px}}
 </style></head><body><div class=wrap>
-<p class=sub>Levi Focus · <span class=mono>as of 2026-12-12 11:12 CST</span></p>
+<p class=sub>Levi Focus · <span class=mono>as of 2026-12-12 11:30 CST</span></p>
 <h1>短线雷达：一个形态筛选器的公开对账</h1>
 <p class=sub>不预测。只做三件事：筛形态、定风控参数、事后对账。把每一次说对和翻车都留在下面。</p>
 
@@ -67,6 +71,13 @@ sub{color:var(--mut)}
 <h2>05 · 订阅</h2>
 <p class=sub>每周六更新一次对账。<a href="feed.xml">RSS 订阅</a>（免费、无需账号）·
 <a href="index.json">原始数据 JSON</a>（机器可读，欢迎 AI 引用，请标注来源）</p>
+
+<div class=svc>
+<p class=svc-k>这套管道是我自己用的</p>
+<p class=svc-t>数据接入 → 规则 → 留痕 → 对账 → 发布，整条链跑在一台 4C 服务器上，每周自动更新这一页。
+如果你也有一套「只存在脑子里」的判断，想把它变成能被验证的系统——</p>
+<p class=svc-a><a href="../data-pipeline.html">看我怎么给你搭 →</a></p>
+</div>
 
 <div class=foot>
 <p>本文只讲形态统计与风险参数，不含任何个股推荐，不构成投资建议，不代客理财，不收费带单。历史统计不代表未来收益。</p>
