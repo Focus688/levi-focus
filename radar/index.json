@@ -1,24 +1,38 @@
 {
  "_meta": {
   "name": "短线雷达 · 公开对账页",
-  "as_of": "2026-12-12 11:38 CST",
+  "as_of": "2026-12-19 10:01 CST",
   "canonical": "https://focus688.github.io/levi-focus/radar/",
   "policy": "只出方法与聚合统计；不出个股代码/名称/买卖点/当日名单。",
   "disclaimer": "本文只讲形态统计与风险参数，不含任何个股推荐，不构成投资建议，不代客理财，不收费带单。历史统计不代表未来收益。"
  },
  "live": {
-  "tracked_signals": 7,
-  "signal_days": 2,
+  "tracked_signals": 18,
+  "signal_days": 7,
   "first_day": "2026-12-10",
-  "last_day": "2026-12-11",
+  "last_day": "2026-12-18",
   "by_setup": {
-   "DEEP12": 5,
-   "TREND_PULL": 2
+   "DEEP12": 11,
+   "TREND_PULL": 7
   },
-  "matured": false,
-  "matured_stats": null,
-  "last20": null,
-  "verdict": "样本未成熟"
+  "matured": true,
+  "matured_stats": {
+   "n": 7,
+   "win3": 0.286,
+   "win5": 0.286,
+   "mean3": -1.02,
+   "mean5": -1.33,
+   "exc5": -1.87
+  },
+  "last20": {
+   "n": 7,
+   "win3": 0.286,
+   "win5": 0.286,
+   "mean3": -1.02,
+   "mean5": -1.33,
+   "exc5": -1.87
+  },
+  "verdict": "未过门槛·建议停用"
  },
  "backtest": {
   "_meta": {

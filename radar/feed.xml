@@ -2,6 +2,6 @@
 <rss version="2.0"><channel>
 <title>短线雷达 · 每周对账</title><link>https://focus688.github.io/levi-focus/radar/</link>
 <description>A股 3–7 日形态筛选的公开统计对账：每周末更新笔数/胜率/超额/判定。不含个股推荐。</description><language>zh-cn</language>
-<lastBuildDate>Sat, 12 Dec 2026 11:38:17 +0800</lastBuildDate>
-<item><title>方法与结论边界：这不是预测器</title><link>https://focus688.github.io/levi-focus/radar/</link><guid isPermaLink="false">2026-12-12方法与结论边界：这不是预测器</guid><pubDate>2026-12-12T10:00:00+08:00</pubDate><description>DEEP12/TREND_PULL 两个形态，两套独立数据源回测。2024–2025 有正超额，2023 与 2026 几乎归零——这是『市场愿意接刀』时才有效的 beta 型优势，不是稳定 alpha。</description></item>
+<lastBuildDate>Sat, 19 Dec 2026 10:01:54 +0800</lastBuildDate>
+<item><title>对账 2026-12-19：累计 7 笔，T+5 胜率 29%</title><link>https://focus688.github.io/levi-focus/radar/</link><guid isPermaLink="false">2026-12-19对账 2026-12-19：累计 7 笔，T+5 胜率 29%</guid><pubDate>2026-12-19T10:00:00+08:00</pubDate><description>最近20笔 T+5 胜率 29%、超额 -1.87%。判定：未过门槛·建议停用。</description></item><item><title>方法与结论边界：这不是预测器</title><link>https://focus688.github.io/levi-focus/radar/</link><guid isPermaLink="false">2026-12-19方法与结论边界：这不是预测器</guid><pubDate>2026-12-19T10:00:00+08:00</pubDate><description>DEEP12/TREND_PULL 两个形态，两套独立数据源回测。2024–2025 有正超额，2023 与 2026 几乎归零——这是『市场愿意接刀』时才有效的 beta 型优势，不是稳定 alpha。</description></item>
 </channel></rss>
